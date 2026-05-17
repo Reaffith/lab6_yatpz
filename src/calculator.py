@@ -32,6 +32,8 @@ def is_even(n):
     """Return True if n is even."""
     return n % 2 == 0
 
+def is_odd(n):
+    return not is_even(n)
 
 def factorial(n):
     """Return the factorial of n."""
